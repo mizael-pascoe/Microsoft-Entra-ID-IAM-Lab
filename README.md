@@ -66,13 +66,13 @@ Sensitive tenant identifiers and personal account information are excluded or re
 
 Established and documented the Microsoft Entra tenant baseline for Northstar Home Furnishings, including initial tenant configuration, licensing identification, directory reconnaissance, and review of core identity, device, application, administrative, and monitoring areas.
 
+#### [Project 02 – User Identity Administration](Project02/Project02-User-Identity-Administration.md)
+
+Provisioned and managed a fictional multi-site cloud workforce in Microsoft Entra ID using consistent identity naming and organizational attributes. The project also demonstrated profile updates, manager relationships, and user lifecycle recovery through deletion and restoration.
+
 ---
 
 ### Planned
-
-#### Project 02 – User Identity Administration
-
-Create and manage fictional Northstar cloud identities using consistent organizational attributes and naming standards.
 
 #### Project 03 – Security Groups & Membership Management
 
