@@ -153,18 +153,11 @@ The test identity was used only for lifecycle validation and was kept separate f
 
 ## Validation
 
-Identity administration was validated throughout the project rather than relying solely on successful creation notifications.
+Post-configuration checks confirmed the following identity and lifecycle states:
 
-Validation included:
-
-- Confirming newly provisioned identities appeared in the user directory
-- Reviewing user profiles after creation
-- Confirming job title, department, and office-location attributes
-- Verifying users were configured as member identities
-- Confirming the manager relationship between Jim Lyons and Manuel Perez
-- Verifying the temporary lifecycle identity moved to the Deleted users state
-- Restoring the temporary identity
-- Confirming restored identity metadata remained intact
+- **Identity & Attributes:** Verified all eight fictional workforce accounts as cloud-native `Member` identities with the intended first name, last name, display name, job title, department, and office location attributes across `CORP`, `DC100`, `ST200`, and `ST300`.
+- **Manager Assignment:** Confirmed Manuel Perez's profile reflects Jim Lyons, Inventory Manager, as his manager.
+- **Lifecycle & Recovery:** Verified `Lifecycle Test User` moved into **Deleted users** upon deletion and returned to the active directory with its metadata intact after restoration.
 
 ---
 
