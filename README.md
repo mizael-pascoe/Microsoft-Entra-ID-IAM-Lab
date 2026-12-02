@@ -70,13 +70,13 @@ Established and documented the Microsoft Entra tenant baseline for Northstar Hom
 
 Provisioned and managed a fictional multi-site cloud workforce in Microsoft Entra ID using consistent identity naming and organizational attributes. The project also demonstrated profile updates, manager relationships, and user lifecycle recovery through deletion and restoration.
 
+#### [Project 03 – Security Groups & Membership Management](Project03/Project03-Security-Groups-Membership-Management.md)
+
+Designed and implemented a cloud security-group structure for Northstar Home Furnishings using assigned membership, location-specific and cross-location access populations, delegated group ownership, and validated membership lifecycle changes.
+
 ---
 
 ### Planned
-
-#### Project 03 – Security Groups & Membership Management
-
-Implement security groups and membership structures to organize identities around business locations, departments, and access requirements.
 
 #### Project 04 – Authentication & MFA
 
@@ -144,10 +144,23 @@ Microsoft-Entra-ID-IAM-Lab/
 │
 ├── README.md
 │
-└── Project01/
-    ├── Project01-Entra-Tenant-Environment.md
+├── Project01/
+│   ├── Project01-Entra-Tenant-Environment.md
+│   └── images/
+│       ├── p1-01-entra-tenant-overview.png
+│       └── p1-02-entra-tenant-properties.png
+│
+├── Project02/
+│   ├── Project02-User-Identity-Administration.md
+│   └── images/
+│       ├── p2-01-northstar-user-directory.png
+│       ├── p2-02-user-manager-relationship.png
+│       └── p2-03-user-lifecycle-restore.png
+│
+└── Project03/
+    ├── Project03-Security-Groups-Membership-Management.md
     └── images/
-        ├── p1-01-entra-tenant-overview.png
-        └── p1-02-entra-tenant-properties.png
-
+        ├── p3-01-northstar-security-groups.png
+        ├── p3-02-group-ownership-membership.png
+        └── p3-03-membership-lifecycle.png
 ---
