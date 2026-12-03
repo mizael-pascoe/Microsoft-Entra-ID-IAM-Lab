@@ -74,13 +74,13 @@ Provisioned and managed a fictional multi-site cloud workforce in Microsoft Entr
 
 Designed and implemented a cloud security-group structure for Northstar Home Furnishings using assigned membership, location-specific and cross-location access populations, delegated group ownership, and validated membership lifecycle changes.
 
+### Project 04 – Authentication & MFA
+
+Implemented and validated multifactor authentication using Security Defaults and Microsoft Authenticator, including authentication-method reconnaissance, number matching, fresh sign-in validation, and administrator-side verification of the registered authentication method.
+
 ---
 
 ### Planned
-
-#### Project 04 – Authentication & MFA
-
-Configure and validate authentication methods and multifactor authentication scenarios.
 
 #### Project 05 – Administrative Roles & RBAC
 
@@ -157,10 +157,18 @@ Microsoft-Entra-ID-IAM-Lab/
 │       ├── p2-02-user-manager-relationship.png
 │       └── p2-03-user-lifecycle-restore.png
 │
-└── Project03/
-    ├── Project03-Security-Groups-Membership-Management.md
+├── Project03/
+│   ├── Project03-Security-Groups-Membership-Management.md
+│   └── images/
+│       ├── p3-01-northstar-security-groups.png
+│       ├── p3-02-group-ownership-membership.png
+│       └── p3-03-membership-lifecycle.png
+│
+└── Project04/
+    ├── Project04-Authentication-MFA.md
     └── images/
-        ├── p3-01-northstar-security-groups.png
-        ├── p3-02-group-ownership-membership.png
-        └── p3-03-membership-lifecycle.png
+        ├── p4-01-mfa-registration-prompt.png
+        ├── p4-02-authenticator-registration-success.png
+        └── p4-03-authentication-method-validation.png
+
 ---
