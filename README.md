@@ -74,7 +74,7 @@ Provisioned and managed a fictional multi-site cloud workforce in Microsoft Entr
 
 Designed and implemented a cloud security-group structure for Northstar Home Furnishings using assigned membership, location-specific and cross-location access populations, delegated group ownership, and validated membership lifecycle changes.
 
-### Project 04 – Authentication & MFA
+#### [Project 04 – Authentication & MFA](Project04/Project04-Authentication-MFA.md)
 
 Implemented and validated multifactor authentication using Security Defaults and Microsoft Authenticator, including authentication-method reconnaissance, number matching, fresh sign-in validation, and administrator-side verification of the registered authentication method.
 
